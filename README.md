@@ -1,14 +1,14 @@
 # consensus
 
 ![Version](https://img.shields.io/badge/version-1.2.0-blue)
-![Go Version](https://img.shields.io/badge/go-1.24%2B-00ADD8)
+![Go Version](https://img.shields.io/badge/go-1.26%2B-00ADD8)
 ![License](https://img.shields.io/badge/license-BSD%203--Clause-green)
 
 A CLI tool that sends prompts to multiple AI providers (OpenAI, Anthropic, Gemini) concurrently and saves their responses for comparison. Includes optional email notifications for real-time updates and a web UI for interactive use.
 
 ## Requirements
 
-- Go 1.24 or higher
+- Go 1.26 or higher
 - Environment variables:
   - `OPENAI_API_KEY` for OpenAI API
   - `ANTHROPIC_API_KEY` for Anthropic API
